@@ -1,6 +1,6 @@
 import unittest
 
-from calc import add, multiply, subtract, subtract_1209231338
+from calc import add, multiply, subtract, subtract_1209231338, subtract_1210003520
 
 
 class TestCalcTest(unittest.TestCase):
@@ -41,6 +41,16 @@ class TestCalcTest(unittest.TestCase):
         self.assertEqual(subtract_1209231338(-2, 5), -7)
         self.assertEqual(subtract_1209231338(2, -5), 7)
         self.assertEqual(subtract_1209231338(-2, -5), 3)
+
+    def test_subtract_1210003520(self):
+        self.assertEqual(subtract_1210003520(5, 3), 2)
+        self.assertEqual(subtract_1210003520(5, 0), 5)
+        self.assertEqual(subtract_1210003520(0, 5), -5)
+        self.assertEqual(subtract_1210003520(0, 0), 0)
+        self.assertEqual(subtract_1210003520(2, 5), -3)
+        self.assertEqual(subtract_1210003520(-2, 5), -7)
+        self.assertEqual(subtract_1210003520(2, -5), 7)
+        self.assertEqual(subtract_1210003520(-2, -5), 3)
 
 
 if __name__ == "__main__":
