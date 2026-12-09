@@ -2,7 +2,7 @@
 
 
 def add(a: int, b: int) -> int:
-    """两数相加"""
+    '''两数相加'''
     return a + b
 
 
