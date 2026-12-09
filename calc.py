@@ -6,4 +6,5 @@ def add(a: int, b: int) -> int:
 
 
 def subtract(a: int, b: int) -> int:
+    """Return the difference between a and b."""
     return a - b
