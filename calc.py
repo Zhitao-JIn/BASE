@@ -27,3 +27,8 @@ def multiply(a: int, b: int) -> int:
     """两数相乘。"""
     # BAS-114: 实现乘法功能
     return a * b
+
+
+def subtract_1209231338(a: int, b: int) -> int:
+    """两数相减。"""
+    return a - b
