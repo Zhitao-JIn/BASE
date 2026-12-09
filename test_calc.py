@@ -16,6 +16,8 @@ class TestCalcTest(unittest.TestCase):
         self.assertEqual(subtract(-2, 5), -7)
         self.assertEqual(subtract(2, -5), 7)
         self.assertEqual(subtract(-2, -5), 3)
+        self.assertEqual(subtract(5, 5), 0)
+        self.assertEqual(subtract(-5, -5), 0)
 
     def test_multiply(self):
         self.assertEqual(multiply(3, 4), 12)
