@@ -32,3 +32,7 @@ def multiply(a: int, b: int) -> int:
 def subtract_1209231338(a: int, b: int) -> int:
     """两数相减。"""
     return a - b
+
+
+def marker_1209231817(a, b):
+    return a + b
