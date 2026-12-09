@@ -7,7 +7,19 @@ def add(a: int, b: int) -> int:
 
 
 def subtract(a: int, b: int) -> int:
-    """两数相减。"""
+    """两数相减。
+
+    Args:
+        a: 被减数。
+        b: 减数。
+
+    Returns:
+        a 减去 b 的结果。
+
+    Examples:
+        >>> subtract(5, 3)
+        2
+    """
     return a - b
 
 
