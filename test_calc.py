@@ -9,6 +9,9 @@ class CalcTest(unittest.TestCase):
 
     def test_subtract(self):
         self.assertEqual(subtract(5, 2), 3)
+        self.assertEqual(subtract(5, 0), 5)
+        self.assertEqual(subtract(0, 5), -5)
+        self.assertEqual(subtract(0, 0), 0)
         self.assertEqual(subtract(2, 5), -3)
         self.assertEqual(subtract(-2, 5), -7)
         self.assertEqual(subtract(2, -5), 7)
