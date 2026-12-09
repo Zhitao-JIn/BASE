@@ -7,10 +7,7 @@ def add(a: int, b: int) -> int:
 
 
 def subtract(a: int, b: int) -> int:
-    """两数相减。
-
-    返回 a 减去 b 的差值。
-    """
+    """两数相减。"""
     return a - b
 
 
